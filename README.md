@@ -1,16 +1,123 @@
-# React + Vite
+# 🎬 Netflix Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Netflix-inspired movie streaming frontend built using React, Vite, Tailwind CSS, and TMDB API.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Features
 
-## React Compiler
+- 🔥 Trending Movies
+- ⭐ Top Rated Movies
+- 🎭 Action / Comedy / Horror Categories
+- 📱 Fully Responsive Design
+- ✨ Smooth Hover Animations
+- 🎬 TMDB API Integration
+- ⚡ Fast Performance with Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- Tailwind CSS
+- Axios
+- TMDB API
+
+---
+
+## 📂 Project Structure
+
+```bash
+src/
+ ├── components/
+ │    ├── Navbar.jsx
+ │    ├── Banner.jsx
+ │    ├── Row.jsx
+ │
+ ├── requests.js
+ ├── App.jsx
+ ├── main.jsx
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Ams1421/netflix-clone.git
+```
+
+Navigate to project:
+
+```bash
+cd netflix-clone
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## 🔑 Environment Variables
+
+Create a `.env` file in root directory:
+
+```env
+VITE_API_KEY=YOUR_TMDB_API_KEY
+```
+
+Get your API key from:
+
+https://www.themoviedb.org/settings/api
+
+---
+
+## 📸 Preview
+
+Add your project screenshot here:
+
+```bash
+preview.png
+```
+
+---
+
+## 🌐 API Used
+
+- TMDB API  
+https://developer.themoviedb.org
+
+---
+
+## 📈 Future Improvements
+
+- Movie Trailer Popup
+- Search Functionality
+- Firebase Authentication
+- Watchlist Feature
+- Framer Motion Animations
+
+---
+
+## 👨‍💻 Author
+
+GitHub:  
+https://github.com/Ams1421
+
+---
+
+## ⭐ Show Your Support
+
+If you like this project, give it a ⭐ on GitHub.
